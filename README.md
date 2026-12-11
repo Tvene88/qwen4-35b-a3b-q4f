@@ -1,7 +1,11 @@
-# qwen4-35b-a3b-q4f: llama.cpp engine for Qwen4-35B-A3B Q4F
+# qwen4-35b-a3b-q4f: llama.cpp engine for Qwen4-35B-A3B Uncensored (Abliterated) Q4F
+
+> **Uncensored / abliterated model.** The model this engine serves is a refusal-removed Qwen4-35B-A3B: it answers
+> without the stock refusal guardrails of the original Qwen model (abliteration done upstream by
+> [`SC117`](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF); we did not re-measure refusal rates).
 
 This repository is the inference engine used to build, measure and serve
-**Qwen4-35B-A3B-Q4F-Abliterated-GGUF**, a GGUF tensor assembly of Qwen4-35B-A3B:
+**Qwen4-35B-A3B-Q4F-Abliterated-GGUF**, an uncensored (abliterated) GGUF tensor assembly of Qwen4-35B-A3B:
 
 - Model: https://huggingface.co/Tvene88/Qwen4-35B-A3B-Q4F-Abliterated-GGUF
 
