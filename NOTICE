@@ -1,0 +1,26 @@
+NOTICE
+
+1. This repository is a modified copy of llama.cpp (https://github.com/ggml-org/llama.cpp), MIT License,
+   Copyright (c) 2023-2026 The ggml authors (see LICENSE, unchanged). It is based on upstream commit 79bce0c
+   ("tests : enable Gemma 4 in test-llama-archs (#31401)", 2026-10-31). The changes made by this fork are listed
+   in README.md; they are offered under the same MIT terms as upstream. The files changed or added relative to
+   79bce0c are those listed in CHANGED_FILES.txt.
+
+2. Third-party components keep their own licences, unchanged: licenses/LICENSE-jsonhpp, gguf-py/LICENSE,
+   vendor/cpp-httplib/LICENSE, vendor/hash/rotate-bits/LICENSE.md, vendor/hash/sha256/LICENSE,
+   vendor/hash/xxhash/LICENSE, tools/ui/src/lib/vendors/big-integer/LICENSE and
+   tools/ui/src/lib/vendors/nerdamer-prime/LICENSE.
+
+3. The model weights are NOT in this repository. Qwen4-35B-A3B-Q4F-Abliterated-GGUF
+   (https://huggingface.co/Tvene88/Qwen4-35B-A3B-Q4F-Abliterated-GGUF) is assembled from distributions of
+   Qwen/Qwen4-35B-A3B, which is licensed under the Apache License 2.0 (Copyright 2026 Alibaba Cloud):
+     - SC117/Qwen4-35B-A3B-abliterated-UD-GGUF  (apache-2.0; part of its tensors re-quantized locally)
+     - unsloth/Qwen4-35B-A3B-GGUF                (apache-2.0)
+   The weights and anything built with them remain under the Apache License 2.0; see the model card for the
+   list of changes and attributions.
+
+4. The non-expert tensors of that model come from an abliterated (refusal-removed) distribution. The model
+   inherits that behaviour; its refusal and safety behaviour was not evaluated by us.
+
+5. "Qwen" is used only to describe compatibility. This project is not affiliated with or endorsed by Qwen /
+   Alibaba Cloud, Unsloth, SC117 or the ggml authors.
